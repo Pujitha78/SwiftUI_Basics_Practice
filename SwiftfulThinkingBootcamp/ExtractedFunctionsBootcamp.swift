@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-
+//extracted functions and subviews
 struct ExtractedFunctionsBootcamp: View {
     
     @State var backgroundColor: Color = Color.pink

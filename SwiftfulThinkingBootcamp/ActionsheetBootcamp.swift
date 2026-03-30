@@ -17,6 +17,8 @@ struct ActionsheetBootcamp: View {
         case isOtherPost
     }
     
+    
+    
     var body: some View {
         VStack {
             HStack {

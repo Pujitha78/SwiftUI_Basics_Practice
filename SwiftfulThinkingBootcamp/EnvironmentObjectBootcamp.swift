@@ -9,7 +9,7 @@ import SwiftUI
 
 // ObservedObject
 // StateObject
-// EnvironmentObject
+// EnvironmentObject: it is put in the environment, all the view in hierarchy can use it, need to be passed one by one
 
 
 class EnvironmentViewModel: ObservableObject {
@@ -52,7 +52,6 @@ struct EnvironmentObjectBootcamp: View {
 struct DetailView: View {
     
     let selectedItem: String
-    
     var body: some View {
         ZStack {
             // background
@@ -105,7 +104,7 @@ struct FinalView: View {
 struct EnvironmentObjectBootcamp_Previews: PreviewProvider {
     static var previews: some View {
         EnvironmentObjectBootcamp()
-        //DetailView(selectedItem: "iPhone")
-        //FinalView()
+//        DetailView(selectedItem: "iPhone")
+//        FinalView()
     }
 }

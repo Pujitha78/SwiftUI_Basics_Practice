@@ -20,6 +20,7 @@ struct ShapesBootcamp: View {
             //.stroke(Color.red)
             //.stroke(Color.blue, lineWidth: 30)
             //.stroke(Color.orange, style: StrokeStyle(lineWidth: 30, lineCap: .round, dash: [30]))
+        //.trim(from: 0.5, to: 1.0) // half circle
             //.trim(from: 0.4, to: 1.0)
 //            .stroke(Color.purple, lineWidth: 50)
             .strokeBorder(Color.red)

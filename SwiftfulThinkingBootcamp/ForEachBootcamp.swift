@@ -17,10 +17,10 @@ struct ForEachBootcamp: View {
             ForEach(data.indices) { index in
                 Text("\(data[index]): \(index)")
             }
-            ForEach(0..<100) { index in
-                Circle()
-                    .frame(height: 50)
-            }
+//            ForEach(0..<100) { index in
+//                Circle()
+//                    .frame(height: 50)
+//            }
         }
     }
 }

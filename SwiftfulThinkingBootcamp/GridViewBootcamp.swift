@@ -7,6 +7,32 @@
 
 import SwiftUI
 
+//struct GridViewBootcamp: View {
+//    var body: some View {
+//        Grid {
+//            GridRow {
+//                Color.green.opacity(0.5)
+//                    .gridCellColumns(3)
+//            }
+//            GridRow {
+//                Color.blue.opacity(0.5)
+//                Color.red.opacity(0.5)
+//                    .gridCellColumns(2)
+//            }
+//            GridRow {
+//                Color.blue.opacity(0.5)
+//                Color.orange.opacity(0.5)
+//                Color.red.opacity(0.5)
+//            }
+//            GridRow {
+//                Color.orange.opacity(0.5)
+//                    .gridCellColumns(2)
+//                Color.red.opacity(0.5)
+//            }
+//        }
+//    }
+//}
+
 struct GridViewBootcamp: View {
     var body: some View {
         Grid(alignment: .center, horizontalSpacing: 8, verticalSpacing: 8) {

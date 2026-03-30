@@ -7,6 +7,31 @@
 
 import SwiftUI
 
+//Button types:
+//1
+//Button("Title") {
+//    action()
+//}
+
+//2
+//Button(role: .cancel) {
+//    backgroundColor = .yellow
+//    //action
+//} label: {
+//    Text("Cancel")
+//    //button text
+//}
+
+//3
+//Button(action: {
+//    self.title = "Button #2 was pressed"
+//}, label: {
+//    Text("Button")
+//})
+
+//4
+//Button("Delete", role: .destructive) { //action}
+
 struct ButtonsBootcamp: View {
     
     @State var title: String = "This is my title"

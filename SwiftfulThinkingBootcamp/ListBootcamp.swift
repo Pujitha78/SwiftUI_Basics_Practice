@@ -15,19 +15,13 @@ struct ListBootcamp: View {
     @State var veggies: [String] = [
         "tomato", "potato", "carrot"
     ]
+    @State var fruitsExpanded: Bool = true
+    @State var veggiesExpanded: Bool = true
     
     var body: some View {
         NavigationView {
             List {
-                Section(
-                    header:
-                        HStack {
-                            Text("Fruits")
-                            Image(systemName: "flame.fill")
-                        }
-                        .font(.headline)
-                        .foregroundColor(.orange)
-                ) {
+                Section(isExpanded: $fruitsExpanded) {
                     ForEach(fruits, id: \.self) { fruit in
                         Text(fruit.capitalized)
                             .font(.caption)
@@ -37,12 +31,28 @@ struct ListBootcamp: View {
                     .onDelete(perform: delete)
                     .onMove(perform: move)
                     .listRowBackground(Color.blue)
+                } header: {
+                    HStack {
+                        Text("Fruits")
+                        Image(systemName: "flame.fill")
+                    }
+                    .font(.headline)
+                    .foregroundStyle(Color.orange)
                 }
                 
-                Section(header: Text("Veggies")) {
-                    ForEach(veggies, id: \.self) { veggies in
-                        Text(veggies.capitalized)
+                Section(isExpanded: $veggiesExpanded) {
+                    ForEach(veggies, id: \.self) { fruit in
+                        Text(fruit.capitalized)
+                            .padding(.vertical)
                     }
+                    .onDelete(perform: delete)
+                    .onMove(perform: move)
+                } header: {
+                    HStack {
+                        Text("Veggies")
+                            .foregroundStyle(Color.purple)
+                    }
+                    
                 }
             }
             .accentColor(.purple)
@@ -52,6 +62,44 @@ struct ListBootcamp: View {
         }
         .accentColor(.red)
     }
+
+    
+//    var body: some View {
+//        NavigationView {
+//            List {
+//                Section(
+//                    header:
+//                        HStack {
+//                            Text("Fruits")
+//                            Image(systemName: "flame.fill")
+//                        }
+//                        .font(.headline)
+//                        .foregroundColor(.orange)
+//                ) {
+//                    ForEach(fruits, id: \.self) { fruit in
+//                        Text(fruit.capitalized)
+//                            .font(.caption)
+//                            .foregroundColor(.white)
+//                            .padding(.vertical)
+//                    }
+//                    .onDelete(perform: delete)
+//                    .onMove(perform: move)
+//                    .listRowBackground(Color.blue)
+//                }
+//                
+//                Section(header: Text("Veggies")) {
+//                    ForEach(veggies, id: \.self) { veggies in
+//                        Text(veggies.capitalized)
+//                    }
+//                }
+//            }
+//            .accentColor(.purple)
+//            //.listStyle(SidebarListStyle())
+//            .navigationTitle("Grocery List")
+//            .navigationBarItems(leading: EditButton(), trailing: addButton)
+//        }
+//        .accentColor(.red)
+//    }
     
     var addButton: some View {
         Button("Add", action: {

@@ -7,8 +7,48 @@
 
 import SwiftUI
 
-struct GridBootcamp: View {
+//struct GridBootcamp: View {
+//    var body: some View {
+//        //grids are lazy bydeafult, beacause thousand of items are created when are in use or when are in display
+//        
+//        let columns: [GridItem] = [
+//            GridItem(.fixed(50), spacing: nil, alignment: nil),
+//            GridItem(.fixed(75), spacing: nil, alignment: nil),
+//            GridItem(.fixed(100), spacing: nil, alignment: nil),
+//            GridItem(.fixed(75), spacing: nil, alignment: nil),
+//            GridItem(.fixed(50), spacing: nil, alignment: nil)
+//            ]
+//        LazyVGrid(columns: columns) {
+//            ForEach(0..<50) { index in
+//                Rectangle()
+//                    .frame(height: 50)
+//            }
+//        }
+//        .padding()
+//    }
     
+    
+//    var body: some View {
+//        //resizes according to the screen
+//        let columns: [GridItem] = [
+//            GridItem(.flexible(), spacing: nil, alignment: nil),
+//            GridItem(.flexible(), spacing: nil, alignment: nil),
+//            GridItem(.flexible(), spacing: nil, alignment: nil),
+//            GridItem(.flexible(), spacing: nil, alignment: nil),
+//            GridItem(.flexible(), spacing: nil, alignment: nil),
+//            GridItem(.flexible(), spacing: nil, alignment: nil)
+//            ]
+//        LazyVGrid(columns: columns) {
+//            ForEach(0..<50) { index in
+//                Rectangle()
+//                    .frame(height: 50)
+//            }
+//        }
+//        .padding()
+//    }
+//}
+
+struct GridBootcamp: View {
     let columns: [GridItem] = [
         GridItem(.flexible(), spacing: 6, alignment: nil),
         GridItem(.flexible(), spacing: 6, alignment: nil),

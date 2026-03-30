@@ -8,6 +8,76 @@
 import SwiftUI
 
 struct BackgroundAndOverlayBootcamp: View {
+    //frame on text
+//    var body: some View {
+//        Text("Hello world")
+//            .frame(width: 100, height: 100, alignment: .center)
+//            .background(
+//                Circle()
+//                    .fill(Color.blue)
+//            )
+//            .frame(width: 120, height: 120, alignment: .center)
+//            .background(
+//                Circle()
+//                    .fill(Color.red)
+//            )
+//    }
+    
+    //frame on circle
+//    var body: some View {
+//        Text("Hello world")
+//            .background(
+//                Circle()
+//                    .fill(LinearGradient(
+//                        gradient: Gradient(colors: [.red, .blue]),
+//                        startPoint: .leading,
+//                        endPoint: .trailing))
+//                    .frame(width: 100, height: 100, alignment: .center)
+//            )
+//            .background(
+//                Circle()
+//                    .fill(LinearGradient(
+//                        gradient: Gradient(colors: [.blue, .red]),
+//                        startPoint: .leading,
+//                        endPoint: .trailing))
+//                    .frame(width: 120, height: 120, alignment: .center))
+//    }
+    
+    
+    //overlays: over or upon something
+//    var body: some View {
+//        Circle()
+//            .fill(Color.pink)
+//            .frame(width: 150, height: 150, alignment: .center)
+//            .overlay(
+//                Text("Hello world")
+//                    .font(.largeTitle)
+//                    .foregroundColor(.white)
+//            )
+//            .background(
+//                Circle()
+//                    .fill(Color.blue)
+//                    .frame(width: 200, height: 200, alignment: .center)
+//            )
+//    }
+    
+    
+//    var body: some View {
+//        Rectangle()
+//            .frame(width: 150, height: 150)
+//            .overlay(
+//                Rectangle()
+//                    .fill(Color.red)
+//                    .frame(width: 100, height: 100)
+//                ,alignment: .topLeading)
+//            .background(
+//                Rectangle()
+//                    .fill(Color.blue)
+//                    .frame(width: 200, height: 200)
+//                , alignment: .bottomTrailing
+//            )
+//    }
+    
     var body: some View {
         Image(systemName: "heart.fill")
             .font(.system(size: 40))

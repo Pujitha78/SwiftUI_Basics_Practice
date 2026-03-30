@@ -9,7 +9,6 @@ import SwiftUI
 
 struct SafeAreaBootcamp: View {
     var body: some View {
-        
         ScrollView {
             VStack {
                 Text("Title goes here")

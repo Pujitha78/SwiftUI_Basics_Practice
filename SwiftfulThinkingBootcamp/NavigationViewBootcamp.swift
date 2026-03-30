@@ -1,10 +1,3 @@
-//
-//  NavigationViewBootcamp.swift
-//  SwiftfulThinkingBootcamp
-//
-//  Created by Nick Sarno on 1/25/21.
-//
-
 import SwiftUI
 
 struct NavigationViewBootcamp: View {

@@ -25,6 +25,7 @@ struct SheetsBootcamp: View {
                     .padding(20)
                     .background(Color.white.cornerRadius(10))
             })
+            //covers entire screen
 //            .fullScreenCover(isPresented: $showSheet, content: {
 //                SecondScreen()
 //            })

@@ -20,6 +20,32 @@ struct DatePickerBootcamp: View {
         return formatter
     }
     
+//    var body: some View {
+//        DatePicker("Select Date", selection: $selectedDate)
+//            .accentColor(.red)
+////            .datePickerStyle(WheelDatePickerStyle())
+////            .datePickerStyle (CompactDatePickerStyle())
+//            .datePickerStyle (GraphicalDatePickerStyle())
+//    }
+
+//    var body: some View {
+//        DatePicker("Select Date", selection: $selectedDate, displayedComponents: [.hourAndMinute])
+//            .accentColor(.red)
+//            .datePickerStyle(CompactDatePickerStyle())
+//    }
+
+//    var body: some View {
+//        VStack {
+//            Text("Selected date is: ")
+//            Text(dateFormatter.string(from: selectedDate))
+//                .font(.title)
+//        }
+//        DatePicker("Select a date", selection: $selectedDate, in: startingDate...endingDate)
+//            .accentColor(.red)
+//            .datePickerStyle(CompactDatePickerStyle())
+//    }
+            
+    
     var body: some View {
         VStack {
             Text("SELECTED DATE IS:")

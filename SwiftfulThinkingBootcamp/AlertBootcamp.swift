@@ -11,13 +11,30 @@ struct AlertBootcamp: View {
     
     @State var showAlert: Bool = false
     @State var alertType: MyAlerts? = nil
-    //@State var alertTitle: String = ""
-    //@State var alertMessage: String = ""
+    @State var alertTitle: String = ""
+    @State var alertMessage: String = ""
     @State var backgroundColor: Color = Color.yellow
     
     enum MyAlerts {
         case success
         case error
+        case warning
+        
+        var title: String {
+            switch self {
+            case .success: return "Show success alert!"
+            case .error: return "Show error alert"
+            case .warning: return "Show warning alert"
+            }
+        }
+        
+        var buttonColor: Color {
+            switch self {
+            case .success: return .green
+            case .error: return .red
+            case .warning: return .yellow
+            }
+        }
     }
     
     var body: some View {

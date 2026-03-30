@@ -14,8 +14,12 @@ struct FruitModel: Identifiable {
 }
 
 class FruitViewModel: ObservableObject {
-    
+    //Lets xcode know that class is observable
+    //views in app that are observing the viewmodel
+    //@publish same as @State but it is in the class, publish will alerts class
     @Published var fruitArray: [FruitModel] = []
+    //@publish pushes the changes in fruitArray to the entire object
+    //When the object is updated we know it is observable, it is observed at the view
     @Published var isLoading: Bool = false
     
     init() {
@@ -44,15 +48,21 @@ class FruitViewModel: ObservableObject {
 }
 
 struct ViewModelBootcamp: View {
+    //@State can be used in struct or view
+    //tells the view to observes the object(whole class), @State is single variable
     
     // @StateObject -> USE THIS ON CREATION / INIT
     // @ObservedObject -> USE THIS FOR SUBVIEWS
+    
+    //if the view is refreshed or reloaded, the observalbe object is also reloaded
+    //    @ObservedObject var fruitViewModel: FruitViewModel = FruitViewModel()
+    
+    //@StateObject: same as observable object, except if the view reloads, the object will persist, it will not refresh
     @StateObject var fruitViewModel: FruitViewModel = FruitViewModel()
     
     var body: some View {
         NavigationView {
             List {
-                
                 if fruitViewModel.isLoading {
                     ProgressView()
                 } else {
@@ -75,7 +85,7 @@ struct ViewModelBootcamp: View {
                                         destination: RandomScreen(fruitViewModel: fruitViewModel),
                                         label: {
                                             Image(systemName: "arrow.right")
-                                                                .font(.title)
+                                                .font(.title)
                                         })
             )
         }
@@ -85,14 +95,24 @@ struct ViewModelBootcamp: View {
 
 
 struct RandomScreen: View {
-    
     @Environment(\.presentationMode) var presentationMode
     @ObservedObject var fruitViewModel: FruitViewModel
     
     var body: some View {
+//        ZStack {
+//            Color.green.ignoresSafeArea()
+//            Button(action: {
+//                presentationMode.wrappedValue.dismiss()
+//            }, label: {
+//                Text("Go back")
+//                    .foregroundColor(.white)
+//                    .font(.largeTitle)
+//                    .fontWeight(.semibold)
+//            })
+//        }
+        
         ZStack {
             Color.green.ignoresSafeArea()
-            
             VStack {
                 ForEach(fruitViewModel.fruitArray) { fruit in
                     Text(fruit.name)

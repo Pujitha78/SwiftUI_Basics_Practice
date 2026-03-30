@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct StateBootcamp: View {
-    
+//@State: it tells the view to watch the state of the variable, because it might change, if the value changes if need to update the view
     @State var backgroundColor: Color = Color.green
     @State var myTitle: String = "My Title"
     @State var count: Int = 0

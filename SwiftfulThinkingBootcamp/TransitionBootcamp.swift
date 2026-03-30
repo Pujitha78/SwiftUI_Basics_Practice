@@ -30,12 +30,37 @@ struct TransitionBootcamp: View {
                         insertion: .move(edge: .bottom),
                         removal: AnyTransition.opacity.animation(.easeInOut)
                     ))
+                    .animation(Animation.easeInOut)
             }
             
             
         }
         .edgesIgnoringSafeArea(.bottom)
     }
+    
+//    var body: some View {
+//        ZStack {
+//            VStack {
+//                Button("BUTTON") {
+//                    showView.toggle()
+//                }
+//                Spacer()
+//            }
+//            
+//            if showView {
+//                RoundedRectangle(cornerRadius: 30)
+//                    .frame(height: UIScreen.main.bounds.height * 0.5)
+//                    .opacity(showView ? 1 : 0)
+////                    .transition(.slide)
+////                    .transition(.move(edge: .leading))
+////                    .transition(AnyTransition.opacity.animation(.easeInOut))
+////                    .transition(AnyTransition.scale.animation(.easeInOut))
+//            }
+//            
+//            
+//        }
+//        .edgesIgnoringSafeArea(.bottom)
+//    }
 }
 
 struct TransitionBootcamp_Previews: PreviewProvider {

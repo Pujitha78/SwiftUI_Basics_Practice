@@ -9,6 +9,21 @@ import SwiftUI
 
 struct PaddingAndSpacerBootcamp: View {
     var body: some View {
+       
+//        Text("Hello, World!")
+//            .background(Color.yellow)
+//            .frame(width: 300, height: 300)
+//            .padding() // adds space on all four corners
+//            .padding(.leading, 30)
+//            .background(Color.blue)
+        
+//        Text("Hello, World!")
+//            .font(.largeTitle)
+//            .fontWeight(.semibold)
+//            .frame(maxWidth: .infinity, alignment: .leading)
+//            .background(Color.red)
+//            .padding(.leading, 30)
+        
         VStack(alignment: .leading) {
             Text("Hello, World!")
                 .font(.largeTitle)
@@ -16,6 +31,7 @@ struct PaddingAndSpacerBootcamp: View {
                 .padding(.bottom, 20)
             
             Text("This is the description of what we will do on this screen. It is multiple lines and we will align the text to the leading edge.")
+//                .multilineTextAlignment(.center)
         }
         .padding()
         .padding(.vertical, 10)

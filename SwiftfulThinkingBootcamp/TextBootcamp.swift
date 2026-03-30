@@ -23,7 +23,7 @@ struct TextBootcamp: View {
             .multilineTextAlignment(.leading)
             .foregroundColor(.red)
             .frame(width: 200, height: 100, alignment: .leading)
-            .minimumScaleFactor(0.1)
+            .minimumScaleFactor(0.1) //resizing the font to fit within the box with 10%
     }
 }
 

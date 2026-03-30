@@ -9,7 +9,14 @@ import SwiftUI
 
 struct FrameBootcamp: View {
     var body: some View {
-        Text("Hello, World!")
+//        Text("Hello, World!")
+//            .background(Color.green)
+//            .frame(width: 300, alignment: .leading)
+//            .frame(maxWidth: .infinity,
+//                   maxHeight: .infinity,
+//                   alignment: .center)
+//            .background(Color.red)
+        Text("Hello, Pujitha!")
             .background(Color.red)
             .frame(height: 100, alignment: .top)
             .background(Color.orange)

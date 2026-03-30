@@ -88,6 +88,9 @@
 		02FD65EC2A16EB39000AEC44 /* GroupBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02FD65EB2A16EB39000AEC44 /* GroupBootcamp.swift */; };
 		02FD65F02A16F626000AEC44 /* AnimationUpdatedBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02FD65EF2A16F626000AEC44 /* AnimationUpdatedBootcamp.swift */; };
 		02FD65F22A16F93B000AEC44 /* MenuBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02FD65F12A16F93B000AEC44 /* MenuBootcamp.swift */; };
+		98FD0D942F2DDF4A00108DD0 /* NavigationStackPracticeBootCamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FD0D932F2DDF4A00108DD0 /* NavigationStackPracticeBootCamp.swift */; };
+		98FD0D962F2DF51E00108DD0 /* AlertPracticeBootCamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FD0D952F2DF51E00108DD0 /* AlertPracticeBootCamp.swift */; };
+		98FD0D982F2DFED800108DD0 /* PickerPracticeBootCamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FD0D972F2DFED800108DD0 /* PickerPracticeBootCamp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -174,6 +177,9 @@
 		02FD65EB2A16EB39000AEC44 /* GroupBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupBootcamp.swift; sourceTree = "<group>"; };
 		02FD65EF2A16F626000AEC44 /* AnimationUpdatedBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationUpdatedBootcamp.swift; sourceTree = "<group>"; };
 		02FD65F12A16F93B000AEC44 /* MenuBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBootcamp.swift; sourceTree = "<group>"; };
+		98FD0D932F2DDF4A00108DD0 /* NavigationStackPracticeBootCamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationStackPracticeBootCamp.swift; sourceTree = "<group>"; };
+		98FD0D952F2DF51E00108DD0 /* AlertPracticeBootCamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPracticeBootCamp.swift; sourceTree = "<group>"; };
+		98FD0D972F2DFED800108DD0 /* PickerPracticeBootCamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickerPracticeBootCamp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -237,14 +243,17 @@
 				02D1340725BF4FE00087A0C2 /* SheetsBootcamp.swift */,
 				02D1340A25BF5CCA0087A0C2 /* PopoverBootcamp.swift */,
 				02D1340D25BF7A210087A0C2 /* NavigationViewBootcamp.swift */,
+				98FD0D932F2DDF4A00108DD0 /* NavigationStackPracticeBootCamp.swift */,
 				02D1341825C34CCE0087A0C2 /* ListBootcamp.swift */,
 				02F9DA3125C37AC6003772CC /* AlertBootcamp.swift */,
+				98FD0D952F2DF51E00108DD0 /* AlertPracticeBootCamp.swift */,
 				02F9DA3525C47E25003772CC /* ActionsheetBootcamp.swift */,
 				02F9DA3825C4A100003772CC /* ContextMenuBootcamp.swift */,
 				02F9DA3B25C4AEF9003772CC /* TextfieldBootcamp.swift */,
 				02F9DA3E25C4C7A9003772CC /* TextEditorBootcamp.swift */,
 				02ECC14725CDC2F20067FF2B /* ToggleBootcamp.swift */,
 				02ECC14A25CDD1C00067FF2B /* PickerBootcamp.swift */,
+				98FD0D972F2DFED800108DD0 /* PickerPracticeBootCamp.swift */,
 				02ECC15025CE01970067FF2B /* ColorPickerBootcamp.swift */,
 				02080E5525D1C35100ED318C /* DatePickerBootcamp.swift */,
 				02080E5825D1D6FB00ED318C /* StepperBootcamp.swift */,
@@ -411,6 +420,8 @@
 				02ECC14B25CDD1C00067FF2B /* PickerBootcamp.swift in Sources */,
 				02FD65E62A1463A0000AEC44 /* ToolbarBootcamp.swift in Sources */,
 				02FD65E82A146987000AEC44 /* ResizableSheetBootcamp.swift in Sources */,
+				98FD0D962F2DF51E00108DD0 /* AlertPracticeBootCamp.swift in Sources */,
+				98FD0D982F2DFED800108DD0 /* PickerPracticeBootCamp.swift in Sources */,
 				028E66432B65E6EB00580761 /* ContentUnavailableViewBootcamp.swift in Sources */,
 				026FB49925B9E09E005B3661 /* SafeAreaBootcamp.swift in Sources */,
 				026094ED25B0DCD40030E091 /* ContentView.swift in Sources */,
@@ -431,6 +442,7 @@
 				02D7F14D25E6C31F008FA82D /* DocumentationBootcamp.swift in Sources */,
 				026FB47A25B77E38005B3661 /* StacksBootcamp.swift in Sources */,
 				02D1340B25BF5CCA0087A0C2 /* PopoverBootcamp.swift in Sources */,
+				98FD0D942F2DDF4A00108DD0 /* NavigationStackPracticeBootCamp.swift in Sources */,
 				02F8BE412741B493007D45BC /* SubmitTextFieldBootcamp.swift in Sources */,
 				02080E6625D2068200ED318C /* DarkModeBootcamp.swift in Sources */,
 				0299CD4125ED5E4A0098C0DC /* ProfileView.swift in Sources */,
